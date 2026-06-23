@@ -1,0 +1,5 @@
+.env
+stitch_/
+stitch_.zip
+__pycache__/
+*.pyc
